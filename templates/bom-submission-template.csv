@@ -1,0 +1,5 @@
+Line,MPN,Manufacturer,Quantity,Package,Reference_Designators,Lifecycle_Note,Alternates_Allowed,Max_Date_Code,Inspection_Level,Target_Unit_Price_USD,Notes
+1,STM32F103C8T6,STMicroelectronics,1000,LQFP-48,U1,Active,Review_Candidate_Only,2024+,Visual_Lot,,Confirm tape-and-reel vs tray
+2,TMS320F28335PGFA,Texas Instruments,250,LQFP-176,U2,Active_Long_Lead,No,2023+,Visual_XRay,,MSL-3 JEDEC tray required; verify HIC/desiccant
+3,EPM7032BLC44-5,Altera (Intel),150,PLCC-44,U3,Obsolete,No,Any_Verified,Visual_XRay_Electrical,,Must be blank/unprogrammed
+4,BAS70SL,onsemi,10000,SOD-923F,D1-D4,Active,Yes_AVL_Approved,2025+,Visual_Lot,,Verify SOD-923F footprint only
