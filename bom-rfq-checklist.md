@@ -7,13 +7,14 @@ Incomplete part numbers are the #1 cause of mismatched quotes, wrong packages on
 - [ ] **Complete Manufacturer Part Number (MPN)** — include density, package, temperature grade, speed grade, and packing suffix (e.g., `TMS320F28335PGFA`, not `TMS320F28335`).
 - [ ] **Manufacturer Name** — avoids ambiguity on generic logic/discrete codes (e.g., `BAS70`, `LM358`, `74HC595`).
 - [ ] **Exact Target Quantity** — separate prototype/evaluation samples from pilot or mass-production volume.
-- [ ] **Required Delivery Date & Destination Country** — clarifies export documentation and carrier options.
+- [ ] **Required Delivery Date & Destination Country** — clarifies export documentation, customs requirements, and carrier options (especially for EU, North America, and Middle East shipments).
 
 ## 2. High-Value Risk Controls (Strongly Recommended)
 
 - [ ] **Approved Alternates / AVL Column** — mark whether alternates are allowed, engineering-review-only, or strictly disallowed (single-source).
 - [ ] **Packaging Format** — Tape & Reel (full reel vs. cut tape), JEDEC Tray, or Tube (critical for pick-and-place feeders and MSL handling).
 - [ ] **Date-Code & MSL Constraints** — specify maximum acceptable date code or bake/dry-pack requirements for MSL-3+ QFPs and BGAs.
+- [ ] **Compliance & Customs Docs** — note RoHS/REACH declarations, Country of Origin (CoO), or commercial invoice formatting required by your import broker.
 - [ ] **Target Price (optional)** — flags unrealistic spot-market outliers early.
 - [ ] **Verification Scope** — specify whether baseline visual/lot checks suffice or whether high-risk lines require X-ray, XRF, curve tracing, or third-party lab testing.
 
@@ -25,4 +26,4 @@ Incomplete part numbers are the #1 cause of mismatched quotes, wrong packages on
 
 ---
 
-*Full guide: [RISEIC BOM Sourcing and Risk Management Guide](https://www.riseic.com/bom-sourcing-guide) · [Upload a BOM for manual review](https://www.riseic.com/bom)*
+*Full guides: [RISEIC BOM Sourcing and Risk Management Guide](https://www.riseic.com/bom-sourcing-guide) · [BOM Quote Checklist](https://www.riseic.com/bom-quote-checklist) · [Upload a BOM for manual review](https://www.riseic.com/bom)*
